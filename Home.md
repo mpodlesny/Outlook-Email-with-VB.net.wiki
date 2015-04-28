@@ -1,4 +1,4 @@
- Public Sub SendMail(ByVal strTO As String, ByVal strSUBJECT As String, ByVal strMESSAGE As String, ByVal strATTACHMENT As String, ByVal bSend As Boolean, ByVal bHTML As Boolean)
+      Public Sub SendMail(ByVal strTO As String, ByVal strSUBJECT As String, ByVal strMESSAGE As String, ByVal strATTACHMENT As String, ByVal bSend As Boolean, ByVal bHTML As Boolean)
         Dim objApp As Object
         Dim objEmail As Object
 
