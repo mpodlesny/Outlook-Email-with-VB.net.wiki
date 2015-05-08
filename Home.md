@@ -1,7 +1,7 @@
 Use the following routine to send emails from within VB.Net using Outlook which has to be installed on the client machine. <br><br>
-strTO - This variable is who the email is going to<br>
-strSUBJECT - The subject line of the email<br>
-strMESSAGE - the body of the email message<br>
+**strTO **- This variable is who the email is going to<br>
+**strSUBJECT **- The subject line of the email<br>
+**strMESSAGE **- the body of the email message<br>
 strATTACHMENT - the drive location and name of the file that is being attached to the email<br>
 bSend - When set to TRUE the email will be sent automatically without it first popping up on the screen for review.  If it is false, the email will pop up on the screen.<br>
 bHTML - When set to true, the email should be in HTML format.  False means it is a plain text email.
